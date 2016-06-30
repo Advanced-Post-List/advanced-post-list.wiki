@@ -1,179 +1,179 @@
 Welcome to the Wiki section for APL. This is where most of the details and tutorials will be, and this page will serve as a table of contents. This will also be open for others who would like to contribute in some way to the knowledge base.
 
-1.  APL Wiki Intro/Welcome
+README.md
 
-    1.  WIKI Table of Contents
+-   Intro/Description
 
-        1.  Getting Started
+    -   Description
 
-            1.  Download/Install
+        -   What is APL Overview
 
-            2.  Locate Settings
+            -   What is it for?
 
-            3.  What Does It Do
+            -   Features
 
-            4.  How Does It Work
+                -   Custom Post Type Support
 
-            5.  For Beginners Hello world
+                -   Dynamic Filtering
 
-        2.  Preset Post Lists Admin Page 0.3 Dashboard
+                -   Info Dialogs
 
-            1.  Create Presets
+        -   Tasks
 
-                1.  Content Sorting/Filter
+            -   Content (Filtering/Sorting)
 
-                    1.  Post Types
+            -   Style
 
-                        1.  Categories & Tags
+            -   Location
 
-                            1.  Any/All
+        -   History of APL
 
-                            2.  Req. Taxonomy within Post\_Type
+    -   Screenshots
 
-                            3.  Req. Selected Terms
+    -   Download/Install
 
-                            4.  Include Terms from Current Page
+        -   Tutorial
 
-                        2.  Page (Children)
+        -   Older Versions
 
-                            1.  Current Page
+        -   Roadmap
 
-                    2.  Post Status
+    -   Wiki
 
-                    3.  List Amount
+    -   FAQs
 
-                    4.  Author Filter
+    -   Development/Roadmap
 
-                    5.  Order By
+    -   Changelogs
 
-                    6.  Permissions
+Table of Contents
 
-                    7.  Ignore Sticky Posts
+1.  Getting Started
 
-                    8.  Exclude Current Post
+    1.  Download/Install
 
-                    9.  Exclude Posts by ID
+    2.  Locate Settings
 
-                    10. Exclude Duplicates from Current Post
+    3.  What Does It Do
 
-                2.  Design Style
+    4.  How Does It Work
 
-                    1.  Exit Message
+    5.  For Beginners Hello world
 
-                    2.  Before List
+2.  [Preset Post Lists Admin Page 0.3 Dashboard](https://github.com/EkoJr/wp-advanced-post-list/wiki/Admin-Settings-0.3)
 
-                    3.  List Content
+    1.  ~~Create Presets~~
 
-                        1.  Internal Shortcodes
+        1.  ~~Content Sorting/Filter~~
 
-                            1.  php\_function
+            1.  ~~Post Types~~
 
-                            2.  post\_comments
+                1.  ~~Categories & Tags~~
 
-                    4.  After List
+                2.  ~~Any/All~~
 
-                3.  Preview
+                3.  ~~Req. Taxonomy within Post\_Type~~
 
-            2.  Preset Database
+                4.  ~~Req. Selected Terms~~
 
-                1.  Default Presets
+                5.  ~~Include Terms from Current Page~~
 
-                2.  Load
+                6.  ~~Page (Children)~~
 
-                3.  Download
+                7.  ~~Current Page~~
 
-                4.  Delete
+            2.  ~~Post Status~~
 
-            3.  Display Presets Location
+            3.  ~~List Amount~~
 
-                1.  Shortcode
+            4.  ~~Author Filter~~
 
-                2.  Widget
+            5.  ~~Order By~~
 
-                3.  PHP Hardcode
+            6.  ~~Permissions~~
 
-            4.  General Options
+            7.  ~~Ignore Sticky Posts~~
 
-                1.  Delete Db Upon Deactivation
+            8.  ~~Exclude Current Post~~
 
-                2.  jQuery UI Theme
+            9.  ~~Exclude Posts by ID~~
 
-                3.  Default Exit Message
+            10. ~~Exclude Duplicates from Current Post~~
 
-                4.  Backup Import/Export
+        2.  ~~Design Style~~
 
-                    1.  Manual Backup phpMyAdmin
+            1.  ~~Exit Message~~
 
-                    2.  Kalin's Post List
+            2.  ~~Before List~~
 
-                5.  Restore Preset Defaults
+            3.  ~~List Content~~
 
-            5.  Misc
+            4.  ~~Internal Shortcodes~~
 
-                1.  jQuery Info Dialogs
+                1.  ~~php\_function~~
 
-    2.  Tutorials for FAQ
+                2.  ~~post\_comments~~
 
-        1.  Beginner users
+            5.  ~~After List~~
 
-        2.  Advanced users
+        3.  ~~Preview~~
 
-    3.  Development/Support
+    2.  ~~Preset Database~~
 
-        1.  Repository/SVN (WP & GitHub)
+        1.  ~~Default Presets~~
 
-        2.  Report a Bug/Feature
+        2.  ~~Load~~
 
-            1.  WordPress Support (Forum)
+        3.  ~~Download~~
 
-            2.  GitHub Issues (Tickets)
+        4.  ~~Delete~~
 
-                1.  Default Format
+    3.  Display Presets Location
 
-                2.  Labels
+        1.  Shortcode
 
-        3.  Roadmap/Milestone
+        2.  Widget
 
-    4.  Intro/Description
+        3.  PHP Hardcode
 
-        1.  Description
+    4.  General Options
 
-            1.  What is APL Overview
+        1.  Delete Db Upon Deactivation
 
-                1.  What is it for?
+        2.  jQuery UI Theme
 
-                2.  Features
+        3.  Default Exit Message
 
-            2.  Tasks
+        4.  Backup Import/Export
 
-                1.  Content (Filtering/Sorting)
+            1.  Manual Backup phpMyAdmin
 
-                2.  Style
+            2.  Kalin's Post List
 
-                3.  Location
+        5.  Restore Preset Defaults
 
-            3.  History of APL
+    5.  Misc
 
-        2.  Screenshots
+        1.  jQuery Info Dialogs
 
-        3.  Download/Install
+3.  Tutorials for FAQ
 
-            1.  Tutorial
+    1.  Beginner users
 
-            2.  Older Versions
+    2.  Advanced users
 
-            3.  Roadmap
+4.  Development/Support
 
-        4.  Wiki
+    1.  Repository/SVN (WP & GitHub)
 
-        5.  FAQs
+    2.  Report a Bug/Feature
 
-        6.  Development/Roadmap
+        1.  WordPress Support (Forum)
 
-        7.  Changelogs
+        2.  GitHub Issues (Tickets)
 
-    5.  Key Features
+            1.  Default Format
 
-        1.  Dynamic Filtering
+            2.  Labels
 
-        2.  Info Dialogs
+    3.  Roadmap/Milestone
