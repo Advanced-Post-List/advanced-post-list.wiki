@@ -2,49 +2,49 @@ Welcome to the Wiki section for APL. This is where most of the details and tutor
 
 README.md
 
--   Intro/Description
+* Intro/Description
 
-    -   Description
+    * Description
 
-        -   What is APL Overview
+        * What is APL Overview
 
-            -   What is it for?
+            * What is it for?
 
-            -   Features
+            * Features
 
-                -   Custom Post Type Support
+                * Custom Post Type Support
 
-                -   Dynamic Filtering
+                * Dynamic Filtering
 
-                -   Info Dialogs
+                * Info Dialogs
 
-        -   Tasks
+        * Tasks
 
-            -   Content (Filtering/Sorting)
+            * Content (Filtering/Sorting)
 
-            -   Style
+            * Style
 
-            -   Location
+            * Location
 
-        -   History of APL
+        * History of APL
 
-    -   Screenshots
+    * Screenshots
 
-    -   Download/Install
+    * Download/Install
 
-        -   Tutorial
+        * Tutorial
 
-        -   Older Versions
+        * Older Versions
 
-        -   Roadmap
+        * Roadmap
 
-    -   Wiki
+    * Wiki
 
-    -   FAQs
+    * FAQs
 
-    -   Development/Roadmap
+    * Development/Roadmap
 
-    -   Changelogs
+    * Changelogs
 
 Table of Contents
 
