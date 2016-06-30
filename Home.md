@@ -28,131 +28,67 @@ README.md
 Table of Contents
 
 1.  Getting Started
-
     1.  Download/Install
-
     2.  Locate Settings
-
     3.  What Does It Do
-
     4.  How Does It Work
-
     5.  For Beginners Hello world
-
 2.  [Preset Post Lists Admin Page 0.3 Dashboard](https://github.com/EkoJr/wp-advanced-post-list/wiki/Admin-Settings-0.3)
-
     1.  ~~Create Presets~~
-
         1.  ~~Content Sorting/Filter~~
-
             1.  ~~Post Types~~
-
                 1.  ~~Categories & Tags~~
-
                 2.  ~~Any/All~~
-
                 3.  ~~Req. Taxonomy within Post\_Type~~
-
                 4.  ~~Req. Selected Terms~~
-
                 5.  ~~Include Terms from Current Page~~
-
                 6.  ~~Page (Children)~~
-
                 7.  ~~Current Page~~
-
             2.  ~~Post Status~~
-
             3.  ~~List Amount~~
-
             4.  ~~Author Filter~~
-
             5.  ~~Order By~~
-
             6.  ~~Permissions~~
-
             7.  ~~Ignore Sticky Posts~~
-
             8.  ~~Exclude Current Post~~
-
             9.  ~~Exclude Posts by ID~~
-
             10. ~~Exclude Duplicates from Current Post~~
-
         2.  ~~Design Style~~
-
             1.  ~~Exit Message~~
-
             2.  ~~Before List~~
-
             3.  ~~List Content~~
-
             4.  ~~Internal Shortcodes~~
-
                 1.  ~~php\_function~~
-
                 2.  ~~post\_comments~~
-
             5.  ~~After List~~
-
         3.  ~~Preview~~
-
     2.  ~~Preset Database~~
-
         1.  ~~Default Presets~~
-
         2.  ~~Load~~
-
         3.  ~~Download~~
-
         4.  ~~Delete~~
-
     3.  Display Presets Location
-
         1.  Shortcode
-
         2.  Widget
-
         3.  PHP Hardcode
-
-    4.  General Options
-
-        1.  Delete Db Upon Deactivation
-
-        2.  jQuery UI Theme
-
-        3.  Default Exit Message
-
-        4.  Backup Import/Export
-
-            1.  Manual Backup phpMyAdmin
-
-            2.  Kalin's Post List
-
-        5.  Restore Preset Defaults
-
+    4.  ~~General Options~~
+        1.  ~~Delete Db Upon Deactivation~~
+        2.  ~~jQuery UI Theme~~
+        3.  ~~Default Exit Message~~
+        4.  ~~Backup Import/Export~~
+            1.  ~~Manual Backup phpMyAdmin~~
+            2.  ~~Kalin's Post List~~
+        5.  ~~Restore Preset Defaults~~
     5.  Misc
-
         1.  jQuery Info Dialogs
-
 3.  Tutorials for FAQ
-
     1.  Beginner users
-
     2.  Advanced users
-
 4.  Development/Support
-
     1.  Repository/SVN (WP & GitHub)
-
     2.  Report a Bug/Feature
-
         1.  WordPress Support (Forum)
-
         2.  GitHub Issues (Tickets)
-
             1.  Default Format
-
             2.  Labels
-
     3.  Roadmap/Milestone
