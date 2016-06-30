@@ -1,6 +1,6 @@
 Welcome to the Wiki section for APL. This is where most of the details and tutorials will be, and this page will serve as a table of contents. This will also be open for others who would like to contribute in some way to the knowledge base.
 
-README.md
+Front Page (Github README.md)
 
 * Intro/Description
     * Description
@@ -25,7 +25,7 @@ README.md
     * Development/Roadmap
     * Changelogs
 
-Table of Contents
+## Table of Contents (Wiki)
 
 1.  Getting Started
     1.  Download/Install
@@ -33,7 +33,7 @@ Table of Contents
     3.  What Does It Do
     4.  How Does It Work
     5.  For Beginners Hello world
-2.  [Preset Post Lists Admin Page 0.3 Dashboard](https://github.com/EkoJr/wp-advanced-post-list/wiki/Admin-Settings-0.3)
+2.  [APL Admin Page 0.3 (Dashboard)](https://github.com/EkoJr/wp-advanced-post-list/wiki/Admin-Dashboard-0.3)
     1.  ~~Create Presets~~
         1.  ~~Content Sorting/Filter~~
             1.  ~~Post Types~~
