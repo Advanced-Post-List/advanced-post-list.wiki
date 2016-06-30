@@ -3,47 +3,26 @@ Welcome to the Wiki section for APL. This is where most of the details and tutor
 README.md
 
 * Intro/Description
-
     * Description
-
         * What is APL Overview
-
             * What is it for?
-
             * Features
-
                 * Custom Post Type Support
-
                 * Dynamic Filtering
-
                 * Info Dialogs
-
         * Tasks
-
             * Content (Filtering/Sorting)
-
             * Style
-
             * Location
-
         * History of APL
-
     * Screenshots
-
     * Download/Install
-
         * Tutorial
-
         * Older Versions
-
         * Roadmap
-
     * Wiki
-
     * FAQs
-
     * Development/Roadmap
-
     * Changelogs
 
 Table of Contents
