@@ -57,7 +57,7 @@ Front Page (Github README.md)
             1.  ~~Exit Message~~
             2.  ~~Before List~~
             3.  ~~List Content~~
-            4.  Internal Shortcodes
+            4.  [Internal Shortcodes](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcodes)
                 1.  php\_function
                 2.  post\_comments
             5.  ~~After List~~
