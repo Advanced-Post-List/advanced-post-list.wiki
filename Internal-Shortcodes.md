@@ -43,6 +43,7 @@
 -   **\[post\_pdf\]** - URL to the page/post's PDF file. (Requires Kalin's PDF Creation Station plugin. See help menu for more info.)
 -   **\[php\_function name="function\_name" param=""\]** - call a user-defined custom function. Refer to [*this blog post (kalinbooks site)*](http://kalinbooks.com/2011/custom-php-functions/) for instructions.
 	-	**Name** - 
+	-	**Param** - 
 
 1* Time shortcodes have an optional format parameter. Format your dates using these possible tokens: m=month, M=text month, F=full text month, d=day, D=short text Day Y=4 digit year, y=2 digit year, H=hour, i=minute, s=seconds. More tokens listed here: [*http://php.net/manual/en/function.date.php.*](http://php.net/manual/en/function.date.php)
 
