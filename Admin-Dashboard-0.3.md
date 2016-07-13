@@ -132,17 +132,35 @@ Preset Database
 Default Presets
 ---------------
 
-Displaying Preset Post Lists
-============================
+# Displaying Preset Post Lists #
+--------------------------------
 
-Shortcode
----------
+## Shortcode ##
 
-Widget
-------
+1. In the Dashboard. *Go to Settings->Advanced Post Lists*.
+2. *Locate & Copy the **Shortcode*** in the Preset Database Table. Look for the row the Preset Name is in, and under Shortcode column there should be the shortcode example. 
+	- Example `[post_list name="PRESET_NAME"]`.
+2.  *Go to the Page/Post Editor*. In the Dashboard, go to Pages/Post Tab->All Pages/Posts, and under the Title of the Page/Post click edit. 
+3.  *Paste the Shortcode* in the Content Editor.Choose either the Visual or Text Tab, and in the Content Editor paste the Shortcode in the location to display a Post List.
 
-PHP Hardcode
-------------
+## Widget ##
+1. In the Dashboard. *Go to Appearance->Widgets Tab*.
+2. Under Available Widgets. *Click/Drag 'Advanced Post Lists' to Sidebar*.
+3. (Optional) *Create a Title* to add above the Post List.
+4. Under 'Preset Name' label. *Select the Preset* to display in the drop down menu.
+5. *Click Save*.
+
+## PHP Hardcode (Advanced Users)##
+1. In the Dashboard. *Go to Settings->Advanced Post Lists*.
+2. *Load the Preset* Post List into the Editor.
+3. *Locate and Copy* the Hardcode under the Preset Database Table (which is only displayed when the Preset is Loaded into the Preset Editor).  
+	- Example `<?php if (method_exists($advanced_post_list, "APL_display")){echo $advanced_post_list->APL_display("PRESET_NAME");} ?>`
+4. *Paste the Hardcode*.
+	1. WP Editor.
+		1. In the Dashboard. Go to Appearance->Editor.
+		2. Select the Template to inject the Post List on.
+		3. Paste the Hardcode.
+	2. 3rd Party Software.
 
 General Options
 ===============
