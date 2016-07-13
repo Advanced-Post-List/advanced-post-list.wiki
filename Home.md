@@ -67,10 +67,10 @@ Front Page (Github README.md)
         2.  ~~Load~~
         3.  ~~Download~~
         4.  ~~Delete~~
-    3.  Display Presets Location
-        1.  Shortcode
-        2.  Widget
-        3.  PHP Hardcode
+    3.  ~~Display Presets Location~~
+        1.  ~~Shortcode~~
+        2.  ~~Widget~~
+        3.  ~~PHP Hardcode~~
     4.  ~~General Options~~
         1.  ~~Delete Db Upon Deactivation~~
         2.  ~~jQuery UI Theme~~
