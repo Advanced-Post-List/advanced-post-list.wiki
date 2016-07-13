@@ -133,7 +133,6 @@ Default Presets
 ---------------
 
 # Displaying Preset Post Lists #
---------------------------------
 
 ## Shortcode ##
 
