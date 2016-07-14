@@ -29,10 +29,11 @@ Front Page (Github README.md)
 
 1.  Getting Started
     1.  Download/Install
-    2.  Locate Settings
-    3.  What Does It Do
-    4.  How Does It Work
-    5.  For Beginners Hello world
+    2.  Locate Plugin Settings
+    3.  How to Use It
+    4.  What Does It Do
+    5.  How Does It Work
+    6.  Potential/Examples
 2.  [APL Admin Page 0.3 (Dashboard)](https://github.com/EkoJr/wp-advanced-post-list/wiki/Admin-Dashboard-0.3)
     1.  ~~Create Presets~~
         1.  ~~Content Sorting/Filter~~
