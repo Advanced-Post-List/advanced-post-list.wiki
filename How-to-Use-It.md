@@ -65,7 +65,7 @@ Probably considered one of the biggest requirement is knowledge/experience in We
 
 The Design Editor (Before List, List Content, & After List) is basically  in an HTML format.
 
-##### HTML #####
+###### HTML ######
 
 This is the basis for creating designs, and is the format which the text boxes will use.
 
