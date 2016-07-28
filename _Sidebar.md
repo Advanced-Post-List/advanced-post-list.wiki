@@ -1,4 +1,4 @@
-### Navigation
+### Navigation ###
 
 1. [Getting Started](https://github.com/EkoJr/wp-advanced-post-list/wiki/Getting-Started)
 	1. [Download/Install](https://github.com/EkoJr/wp-advanced-post-list/wiki/Download-Install)
