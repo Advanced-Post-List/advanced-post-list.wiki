@@ -1,4 +1,3 @@
-# Development & Support #
 [//]: # (**IDEAS TO-ADD: IRC WordPress chat, Tortuous SVN**)
 
 
