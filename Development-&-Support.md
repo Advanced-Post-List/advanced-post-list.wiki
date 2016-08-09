@@ -8,9 +8,9 @@ As many may have noticed, APL resides in 2 different repositories, one on [WordP
 
 The following are some of the main pages connected to Development & Support...
 
-- [**Repository (WP & GitHub)**](https://github.com/EkoJr/wp-advanced-post-list/wiki/Repository-(WP-&-GitHub)) - SVN & Git development process and workflow.
-- [**Submit a Bug/Idea**](https://github.com/EkoJr/wp-advanced-post-list/wiki/Submit-a-Report) - Details for submitting a defect, enhancement, or a question.
-- [**Milestones (Roadmap)**](https://github.com/EkoJr/wp-advanced-post-list/wiki/Milestones-(Roadmap))
+- [**Repository (WP & GitHub)**](https://github.com/EkoJr/wp-advanced-post-list/wiki/Repository-(WP-&-GitHub)): SVN & Git development process and workflow.
+- [**Submit a Bug/Idea**](https://github.com/EkoJr/wp-advanced-post-list/wiki/Submit-a-Report): Details for submitting a defect, enhancement, or a question.
+- [**Milestones (Roadmap)**](https://github.com/EkoJr/wp-advanced-post-list/wiki/Milestones-(Roadmap)): Future development and ideas.
 	- [Changelog](https://wordpress.org/plugins/advanced-post-list/changelog/)
 	- History
 
@@ -31,13 +31,15 @@ Helpful information for checking recent modifications when considering compatibl
 
 **Check for Planned Updates**
 
-[Milestones](https://github.com/EkoJr/wp-advanced-post-list/wiki/Milestones-(Roadmap)) - Details regarding ideas and plans for future development.
+
+
+- [Milestones](https://github.com/EkoJr/wp-advanced-post-list/wiki/Milestones-(Roadmap)): Details regarding ideas and plans for future development.
 
 **Current Version Changes**
 
-[Changelog](https://wordpress.org/plugins/advanced-post-list/changelog/ "Advanced Post List - WordPress Plugins") - Advanced Post List's main page on WordPress Plugins.
-[WP Trac/SVN Log](https://plugins.trac.wordpress.org/log/advanced-post-list/ "Advanced Post List - WordPress Plugin Repository") - Developers log for comparing the more recent or two different Revisions.
-[GitHub Commit Log](https://github.com/EkoJr/wp-advanced-post-list/commits/master) - Most recent development logs with GitHub.
+- [Changelog](https://wordpress.org/plugins/advanced-post-list/changelog/ "Advanced Post List WordPress Plugins"): Advanced Post List's main page on WordPress Plugins.
+- [WP Trac/SVN Log](https://plugins.trac.wordpress.org/log/advanced-post-list/ "Advanced Post List WordPress Plugin Repository"): Developers log for comparing the more recent or two different Revisions.
+- [GitHub Commit Log](https://github.com/EkoJr/wp-advanced-post-list/commits/master): Most recent development logs with GitHub.
 
 ## Resources ##
 
