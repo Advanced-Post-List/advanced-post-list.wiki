@@ -8,7 +8,7 @@ As many may have noticed, APL resides in 2 different repositories, one on [WordP
 The following are some of the main pages connected to Development & Support...
 
 - [**Repository (WP & GitHub)**](https://github.com/EkoJr/wp-advanced-post-list/wiki/Repository-(WP-&-GitHub)): SVN & Git development process and workflow.
-- [**Submit a Bug/Idea**](https://github.com/EkoJr/wp-advanced-post-list/wiki/Submit-a-Report): Details for submitting a defect, enhancement, or a question.
+- [**Submit a Report (Bug/Idea)**](https://github.com/EkoJr/wp-advanced-post-list/wiki/Submit-a-Report): Details for submitting a defect, enhancement, or a question.
 - [**Milestones (Roadmap)**](https://github.com/EkoJr/wp-advanced-post-list/wiki/Milestones-(Roadmap)): Future development and ideas.
 	- [Changelog](https://wordpress.org/plugins/advanced-post-list/changelog/)
 	- History
