@@ -9,7 +9,7 @@
 3. Tutorials
 	1. Beginner Users
 	2. Advanced Users
-4. Development/Support
-	1. Repository/SVN
-	2. Report a Bug
-	3. Roadmap/Milestone
+4. [Development & Support](https://github.com/EkoJr/wp-advanced-post-list/wiki/Development-&-Support)
+	1. [Repository (WP & GitHub)](https://github.com/EkoJr/wp-advanced-post-list/wiki/Repository-(WP-&-GitHub))
+	2. [Report a Bug/Idea](https://github.com/EkoJr/wp-advanced-post-list/wiki/Submit-a-Report)
+	3. [Roadmap/Milestone](https://github.com/EkoJr/wp-advanced-post-list/wiki/Milestones-(Roadmap))
