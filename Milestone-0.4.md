@@ -1,6 +1,6 @@
 # Milestone 0.4
 
-It is currently loosely planned out, but this version will more than likely include a database update (**DB^**) to include additional variables for saved presets.
+It is currently loosely planned out, but given that this version is a subversion update (0.X^.0), it is likely to include a database update (**DB^**).
 
 General List
 * (Internal) Shortcodes
