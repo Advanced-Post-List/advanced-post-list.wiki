@@ -7,15 +7,14 @@ General List
 	* Create/Use a Class Object for call functions.
 	* Enhance shortcode params RegEx to handle individual params better.
 * Filter
-	* **DB^** Create Class APL_Filter
-	* **DB^** Time & Date preset settings
+	* Create Class APL_Filter **DB^**
+	* Time & Date preset settings **DB^**
 * Design
-	* **DB^** Create Class APL_Design (or Style?)
-* **DB^** Update APLPresetObj and/or APLPresetDbObj to save ID names for Filter and Design
-* (Possibly) Update UI to have separate WP Menu tabs
+	* Create Class APL_Design (or Style?) #9 **DB^**
+* Update APLPresetObj and/or APLPresetDbObj to save ID names for Filter and Design **DB^**
 * Admin UI
 	* Follow WP's Default Style
-	* Create WP Dashboard Side Menu
+	* Create WP Dashboard Side Menu #10
 		* Dashboard
 		* Database (All Presets)
 		* Add New 
