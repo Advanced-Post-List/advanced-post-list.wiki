@@ -1,5 +1,3 @@
-### Navigation ###
-
 #### **[Home] (https://github.com/EkoJr/wp-advanced-post-list/wiki)** ####
 
 1. [Getting Started](https://github.com/EkoJr/wp-advanced-post-list/wiki/Getting-Started)
