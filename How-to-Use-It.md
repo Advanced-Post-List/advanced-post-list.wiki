@@ -83,7 +83,7 @@ The Design Editor (Before List, List Content, & After List) is basically  in an 
 
 This is the basis for creating designs, and is the format which the text boxes will use.
 
-**Tutorial Sites**
+*Tutorial Sites*
 
 - [W3Schools HTML](http://www.w3schools.com/html/) 
 
@@ -91,7 +91,7 @@ This is the basis for creating designs, and is the format which the text boxes w
 
 Like most other HTML files, there is the option to use CSS either by InLine, or IDs and Classes.
 
-**Tutorial Sites**
+*Tutorial Sites*
 
 - [W3Schools CSS](http://www.w3schools.com/css/)
 - [CSS Turtorial.net](http://www.csstutorial.net/)
@@ -102,9 +102,9 @@ Like most other HTML files, there is the option to use CSS either by InLine, or 
 
 [//]: # (*jQuery* - Need more info)
 
-*PHP* - 
+**PHP** - For advanced users who need custom functions.
 
-**Tutorial Sites**
+*Tutorial Sites*
 
 - [W3Schools PHP](http://www.w3schools.com/php/)
 - [PHP.net](http://php.net/manual/en/tutorial.php)
