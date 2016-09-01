@@ -1,13 +1,11 @@
 # Download/Install #
 
-Content
-
-> - Description
-> - Automatic Install
-> - Manual Install
-> 	- WP Upload
-> 	- FTP
-> - Troubleshooting
+> - [Automatic Install](#automatic-install)
+> - [Manual Install](#manual-install)
+> 	- [WP Upload](#wp-upload)
+> 	- [FTP](#ftp)
+> - [Troubleshooting](#troubleshooting)
+>   - [Advanced Troubleshooting](#advanced-troubleshooting)
 
 ## Automatic Install ##
 
@@ -60,7 +58,7 @@ Occasionally, a WordPress Plugin may not work as expected, or at all, or conflic
 3. Deactivate and re-activate the Plugin to see if this makes it work.
 
 
-### Advanced Troubleshoot ###
+### Advanced Troubleshooting ###
 
 If you are experiencing problems, the following are the steps you need to take to troubleshoot the Plugin:
 
