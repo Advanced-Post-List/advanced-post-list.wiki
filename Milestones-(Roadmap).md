@@ -5,7 +5,7 @@ Since Milestones on GitHub Issues don't use Markdown for composing messages. Add
 Brief descriptions to links with more in depth descriptions if added.
 
 List of Active/Queued Milestones
-* 0.3
+* 0.3 - (Detailed / [Ticket](https://github.com/EkoJr/wp-advanced-post-list/milestone/4)) - Core overhaul.
 * 0.4 ([Detailed](https://github.com/EkoJr/wp-advanced-post-list/wiki/Milestone-0.4) / [Ticket](https://github.com/EkoJr/wp-advanced-post-list/milestone/1)) - Further Backend development
 * 0.5
-* 1.0
+* 1.0 (Details / [Ticket](https://github.com/EkoJr/wp-advanced-post-list/milestone/3)) - Completed Core Version. Used to Subversion Enhancements.
