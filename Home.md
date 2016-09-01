@@ -1,4 +1,6 @@
-Welcome to the Wiki section for APL. This is where most of the details and tutorials will be, and this page will serve as a table of contents. This will also be open for others who would like to contribute in some way to the knowledge base.
+Welcome to the Wiki section for APL. This Wiki is where most of the details and tutorials will be, and is also open for others to contribute in some way to the knowledge base.
+
+Note: This Front Page is currently a _WIP_ until other pages have been added. Navigation can currently be fount to the right.
 
 Front Page (Github README.md)
 
