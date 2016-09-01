@@ -1,5 +1,3 @@
-# Download/Install #
-
 > - [Automatic Install](#automatic-install)
 > - [Manual Install](#manual-install)
 > 	- [WP Upload](#wp-upload)
@@ -7,7 +5,7 @@
 > - [Troubleshooting](#troubleshooting)
 >   - [Advanced Troubleshooting](#advanced-troubleshooting)
 
-## Automatic Install ##
+# Automatic Install #
 
 One of the most common and user friendly way is to use WP's Built-in Plugin Installer.
 
@@ -16,7 +14,7 @@ One of the most common and user friendly way is to use WP's Built-in Plugin Inst
 3. On Advanced Post List, click 'Install Now'
 4. After successfully installing Advanced Post Lists, click 'Activate Plugin'.
 
-## Manual Install ##
+# Manual Install #
 
 In some cases, it is preferred or required to install Plugins Manually.
 
@@ -25,7 +23,7 @@ In some cases, it is preferred or required to install Plugins Manually.
 - If you wish to control the placement and the process of installing a WordPress Plugin.
 - If your server does not permit automatic installation of a WordPress Plugin.
 
-### WP Upload ###
+## WP Upload ##
 
 WordPress also offers an alternate built-in method to upload the plugin through the Dashboard.
 
@@ -36,7 +34,7 @@ WordPress also offers an alternate built-in method to upload the plugin through 
 5. Click 'Install Now'.
 6. After successfully installing Advanced Post Lists, click 'Activate Plugin'.
 
-### FTP ###
+## FTP ##
 
 Installation of a WordPress Plugin manually requires FTP familiarity and the awareness that you may put your site at risk.
 
@@ -49,7 +47,7 @@ Backup your site completely before proceeding.
 5. Go to Plugins screen and find the newly uploaded Plugin in the list.
 6. Click Activate to activate it.
 
-## Troubleshooting ##
+# Troubleshooting #
 
 Occasionally, a WordPress Plugin may not work as expected, or at all, or conflict with another WordPress Plugin.
 
@@ -58,7 +56,7 @@ Occasionally, a WordPress Plugin may not work as expected, or at all, or conflic
 3. Deactivate and re-activate the Plugin to see if this makes it work.
 
 
-### Advanced Troubleshooting ###
+## Advanced Troubleshooting ##
 
 If you are experiencing problems, the following are the steps you need to take to troubleshoot the Plugin:
 
