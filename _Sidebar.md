@@ -7,7 +7,7 @@
 2. [APL Dashboard 0.3](https://github.com/EkoJr/wp-advanced-post-list/wiki/Admin-Dashboard-0.3)
 	1. [Internal Shortcodes](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcodes)
 3. Tutorials
-	1. Beginner Users
+	1. Novice Users
 	2. Advanced Users
 4. [Development & Support](https://github.com/EkoJr/wp-advanced-post-list/wiki/Development-&-Support)
 	1. [Repository (WP & GitHub)](https://github.com/EkoJr/wp-advanced-post-list/wiki/Repository-(WP-&-GitHub))
