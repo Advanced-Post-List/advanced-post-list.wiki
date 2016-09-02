@@ -25,10 +25,12 @@ Front Page (Wiki Home, Git README.md, & WP Plugin Page)
         * Current/Older Versions
         * Tutorial
         * Roadmap
+    * Changelogs
+    * FAQs
     * Wiki
         * ?Getting Started
         * ?APL Info/Documentation
         * ?Development & Support
-    * FAQs
-    * Development/Roadmap
-    * Changelogs
+    * Development & Support
+	    * ?Bug Reporting
+	    * ?MilesStones/Roadmap
