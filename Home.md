@@ -1,31 +1,34 @@
 Welcome to the Wiki section for APL. This Wiki is where most of the details and tutorials will be, and is also open for others to contribute in some way to the knowledge base.
 
-Note: This Front Page is currently a _WIP_ until other pages have been added. Navigation can currently be found to the right.
+**Note:** This Front Page is currently a _WIP_ until other pages have been added. Navigation can be found to the right.
 
-Front Page (Github README.md)
+Front Page (Wiki Home, Git README.md, & WP Plugin Page)
 
 * Intro/Description
     * Description
-        * What is APL Overview
-            * What is it for?
-            * Features
-                * Custom Post Type Support
-                * Dynamic Filtering
-                * Info Dialogs
+        * What is APL
+	        * What Does It Do?
+            * What is It For?
+            * Why Use It?
+            * How Does It Work?
         * Tasks
             * Content (Filtering/Sorting)
-            * Style
+            * Style (Design)
             * Location
-        * History of APL
+        * Features
+            * Custom Post Type Support
+            * Dynamic Filtering
+            * Info Dialogs
+            * Back Ups
     * Screenshots
     * Download/Install
+        * Current/Older Versions
         * Tutorial
-        * Older Versions
         * Roadmap
     * Wiki
-        * ToC
+        * ?Getting Started
+        * ?APL Info/Documentation
+        * ?Development & Support
     * FAQs
     * Development/Roadmap
     * Changelogs
-
-
