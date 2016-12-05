@@ -1,20 +1,30 @@
 Contents (index)
 
 > - [Description](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#description)
-> - [Usage?](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#usage)
-> - [Filters/Params](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#filtersparams)
-> - [Return?](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#return)
-> - [Examples](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#examples)
-> - [Changelog](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#changelog)
+> - [Usage](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#usage)
+>   - [Default](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#default)
+> - [Params](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#params)
+> - [Return](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#return)
+> - [Examples/Sample](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#examples)
+> - [Source](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#source)
+> - [Additional Resources](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#additional)
 
-## Description ##
+# Description #
 
-## Usage? ##
+# Usage #
 
-## Filters/Params ##
+## Default Usage ##
 
-## Return? ##
+# Params #
 
-## Examples ##
+- List
 
-## Changelog ##
+	```CODE```
+
+# Return #
+
+# Examples/Sample #
+
+# Source #
+
+# Additional Resources #
