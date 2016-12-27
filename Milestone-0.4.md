@@ -25,7 +25,8 @@ Here are some of the current ideas in store for 0.4, and given that this version
     - Multi Layout support for Admin UI 
 - **[Prep]** Internalization & Localization (Translation Support). [#6](https://github.com/EkoJr/wp-advanced-post-list/issues/6) 
 
-Front-end UI  
+Front-end UI
+
 - General Design/Style UI 
     - Follow WP's Default Style 
     - Redesign Before, Content, & After to hide Before & After. 
