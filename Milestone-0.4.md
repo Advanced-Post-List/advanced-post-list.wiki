@@ -12,7 +12,6 @@ Here are some of the current ideas in store for 0.4, and given that this version
     - Improve shortcode params RegEx to handle attributes in any order, OR use wp shortcode api for better variable handling and regex replacing (stripping shortcode). 
     - 1* Preset [post_list] (General Global Setting?).
       Note: Default display nothing. 
-
 - Filter 
     - Create Class APL_Filter. **DB^** 
     - Time & Date preset settings?. **DB^** 
