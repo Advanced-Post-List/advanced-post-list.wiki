@@ -26,22 +26,22 @@ Here are some of the current ideas in store for 0.4, and given that this version
 - **[Prep]** Internalization & Localization (Translation Support). [#6](https://github.com/EkoJr/wp-advanced-post-list/issues/6) 
 
 
-Front-end UI
+Front-end UI 
 
 - General Design/Style UI 
-    - Follow WP's Default Style 
+    - Follow WP's Default Style.
     - Redesign Before, Content, & After to hide Before & After. 
-        - Hide/Enable Exit Message 
-    - Hide & show post_types on demand. 
-- Admin Dashboard Side Menu UI[#10](https://github.com/EkoJr/wp-advanced-post-list/issues/10) 
-    - Create WP Dashboard Side Menu 
-        - Dashboard 
-        - Database (All Presets) 
-            - All/Presets 
-        - Add New 
-            - Preset 
-                - Preview 
-        - General Settings
+        - Hide/Enable Exit Message.
+    - Hide & show post_types on demand.
+- Admin Dashboard Side Menu UI. [#10](https://github.com/EkoJr/wp-advanced-post-list/issues/10) 
+    - Create WP Dashboard Side Menu.
+        - Dashboard
+        - Database (All Presets)
+            - All/Presets
+        - Add New
+            - Preset
+                - Preview
+        - General Setting
 
 ## (Internal Shortcodes) ##
 
