@@ -1,7 +1,7 @@
 # Internal Shortcodes #
 
 
--   **[[ID]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BID%5D)** - The Unique ID number of the Page/Post.
+-   **[\[ID\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BID%5D)** - The Unique ID number of the Page/Post.
 -   **\[post\_title\]** - Page/Post Title.
 -   **[\[post_name\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Name%5D)** - Page/Post Slug Name.
 -   **\[post\_permalink\]** - The Post/Page permalink.
