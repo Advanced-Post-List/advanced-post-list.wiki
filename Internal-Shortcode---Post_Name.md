@@ -7,7 +7,7 @@
 
 # Description #
 
-Adds the Post Slug.
+Adds the Post Slug (post_name).
 
 # Usage #
 
@@ -15,7 +15,7 @@ Adds the Post Slug.
 
 # Return #
 
-(_string_) WP_Post->post_name.
+(_string_) WP_Post->Post_Name.
 
 # Examples/Sample #
 
@@ -24,15 +24,15 @@ Adds the Post Slug.
     /**
      * Post Name Shortcode
      * 
-     * Desc: Adds the Post Slug from WP_Post->post_name.
+     * Desc: Adds the Post Slug (post_name).
      * 
      * 1. Add to return the Post Post_Name.  
      * 2. Return string.  
      * 
      * @since 0.4.0
      * 
-     * @param array $atts {}.
-     * @return array Post->Name/Slug.
+     * @param array $atts
+     * @return string WP_Post->Post_Name.
      */
     public function post_name($atts)
     {
