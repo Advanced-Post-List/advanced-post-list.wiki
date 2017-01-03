@@ -74,10 +74,10 @@ File: [advanced-post-list/includes/class/apl_shortcodes.php](https://github.com/
 
 # Additional Resources #
 
-[PHP Date/Time Function](http://php.net/manual/en/function.date.php "PHP Date - Manual") - Describes the format used in APL.
+- [PHP Date/Time Function](http://php.net/manual/en/function.date.php "PHP Date - Manual") - Describes the format used in APL.
 
 ## Related ##
 
-**[\[post_date_gmt\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Date_GMT%5D "Internal Shortcode | [Post_Date_GMT]")** - WP_Post Date/Time GMT.
-**[\[post_modified\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Modified%5D "Internal Shortcode | [Post_Modified]")** - WP_Post Modified Date/Time.
-**[\[post_modified_gmt\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Modified_GMT%5D "Internal Shortcode | [Post_Modified_GMT]")** - WP_Post Modified Date/Time GMT.
+- **[\[post_date_gmt\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Date_GMT%5D "Internal Shortcode | [Post_Date_GMT]")** - WP_Post Date/Time GMT.
+- **[\[post_modified\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Modified%5D "Internal Shortcode | [Post_Modified]")** - WP_Post Modified Date/Time.
+- **[\[post_modified_gmt\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Modified_GMT%5D "Internal Shortcode | [Post_Modified_GMT]")** - WP_Post Modified Date/Time GMT.
