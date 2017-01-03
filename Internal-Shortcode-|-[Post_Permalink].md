@@ -15,7 +15,7 @@ Post Permalink (URL) Shortcode associated with WP's Permalink configuration for 
 
 # Return #
 
-(_string_) Permalink/URL with WP_Post ID.
+(_string_) Permalink/URL from WP_Post ID.
 
 # Examples/Sample #
 
