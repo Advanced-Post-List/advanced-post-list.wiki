@@ -7,7 +7,7 @@
 
 # Description #
 
-Adds the Post ID to List Content.
+Adds the Post ID.
 
 # Usage #
 
