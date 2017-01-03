@@ -1,4 +1,27 @@
-/**
+> - [Description](#description)
+> - [Usage](#usage)
+> - [Return](#return)
+> - [Examples/Sample](#examples)
+> - [Source](#source)
+> - [Additional Resources](#additional-resources)
+
+# Description #
+
+Adds the Post Slug (post_name). Alias to [post_name]
+
+# Usage #
+
+`[post_slug]`
+
+# Return #
+
+(_string_) WP_Post->Post_Name.
+
+# Examples/Sample #
+
+# Source #
+
+    /**
      * Post Slug Shortcode
      * 
      * Desc: Adds the Post Slug from WP_Post->post_name.
@@ -23,3 +46,5 @@
         //STEP 2
         return $return_str;
     }
+
+# Additional Resources #
