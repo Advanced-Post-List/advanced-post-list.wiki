@@ -19,7 +19,7 @@ Adds the Post Title.
 
 # Examples/Sample #
 
-#### Example 1 ####
+### Example 1 ###
 
 	[post_title]
 
