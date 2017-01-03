@@ -21,6 +21,8 @@ Adds the Post Slug (post_name). Alias to [post_name]
 
 # Source #
 
+File: [advanced-post-list/includes/class/apl_shortcodes.php](https://github.com/EkoJr/wp-advanced-post-list/blob/dev/advanced-post-list/includes/class/apl_shortcodes.php#L175-L183 "APL Shortcodes")
+
     /**
      * Post Slug Shortcode
      * 
