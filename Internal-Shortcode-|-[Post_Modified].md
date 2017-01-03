@@ -81,6 +81,6 @@ File: [advanced-post-list/includes/class/apl_shortcodes.php](https://github.com/
 
 ## Related ##
 
-**[\[post_date\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Date%5D "Internal Shortcode | [Post_Date]")** - WP_Post Date/Time.
-**[\[post_date_gmt\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Date_GMT%5D "Internal Shortcode | [Post_Date_GMT]")** - WP_Post Date/Time GMT.
-**[\[post_modified_gmt\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Modified_GMT%5D "Internal Shortcode | [Post_Modified_GMT]")** - WP_Post Modified Date/Time GMT.
+- **[\[post_date\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Date%5D "Internal Shortcode | [Post_Date]")** - WP_Post Date/Time.
+- **[\[post_date_gmt\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Date_GMT%5D "Internal Shortcode | [Post_Date_GMT]")** - WP_Post Date/Time GMT.
+- **[\[post_modified_gmt\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Modified_GMT%5D "Internal Shortcode | [Post_Modified_GMT]")** - WP_Post Modified Date/Time GMT.
