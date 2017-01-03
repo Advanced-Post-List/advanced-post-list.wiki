@@ -60,4 +60,4 @@ File: [advanced-post-list/includes/class/apl_shortcodes.php](https://github.com/
 
 ## Related ##
 
-**[guid]** - WP Default URL.
+**[\[guid\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BGuid%5D "Internal Shortcode | [Guid]")** - WP Default URL.
