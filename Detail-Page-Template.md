@@ -7,7 +7,7 @@ Contents (index)
 > - [Return](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#return)
 > - [Examples/Sample](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#examples)
 > - [Source](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#source)
-> - [Additional Resources](https://github.com/EkoJr/wp-advanced-post-list/wiki/Detail-Page-Template#additional)
+> - [Additional Resources](#additional-resources)
 
 # Description #
 
