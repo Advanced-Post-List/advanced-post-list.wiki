@@ -11,12 +11,7 @@ Contents (index)
 
 # Description #
 
-Adds the Post ID to List Content.
-
 # Usage #
-
-`[ID]`
-
 
 # Params #
 
