@@ -74,7 +74,7 @@ File: [advanced-post-list/includes/class/apl_shortcodes.php](https://github.com/
 
 # Additional Resources #
 
-- [PHP Date/Time Function](http://php.net/manual/en/function.date.php "PHP Date - Manual") - Describes the format used in APL.
+- [Format for PHP Date/Time Function](http://php.net/manual/en/function.date.php "PHP Date - Manual") - Describes the format used in APL.
 
 ## Related ##
 
