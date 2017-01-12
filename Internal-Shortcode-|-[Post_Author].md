@@ -1,5 +1,6 @@
 > - [Description](#description)
 > - [Usage](#usage)
+> - [Params](#params)
 > - [Return](#return)
 > - [Examples/Sample](#examples)
 > - [Source](#source)
