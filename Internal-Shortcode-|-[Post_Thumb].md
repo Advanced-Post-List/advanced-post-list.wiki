@@ -133,7 +133,7 @@ File: [advanced-post-list/includes/class/apl_shortcodes.php](https://github.com/
             }
         }
         
-        //FALLBACK IMAGE (No Featured Image)
+        //EXTRACT/FALLBACK IMAGE (No Featured Image)
         //STEP 3
         if ( strtolower($atts_value['extract']) != 'none' && empty($return_str) )
         {
