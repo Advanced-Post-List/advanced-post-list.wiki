@@ -12,11 +12,11 @@ Adds the WP's built-in taxonomy Categories that is associated with the post.
 
 # Usage #
 
-`[post_categories dilimiter=", " links="true"]
+`[post_categories delimiter=", " links="true"]
 
 # Params #
 
-#### dilimiter ####
+#### delimiter ####
 _(string)_ _(optional)_ Adds a string to divide multiple categories.
 Default: ", "
 
