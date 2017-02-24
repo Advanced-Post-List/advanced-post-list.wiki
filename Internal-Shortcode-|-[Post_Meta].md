@@ -12,7 +12,7 @@ Adds post meta data used within associated post/page.
 
 # Usage #
 
-`[post_meta name=""]
+`[post_meta name=""]'
 
 # Params #
 
