@@ -12,7 +12,7 @@ Adds (custom) taxonomy terms within the associated post/page. Displays both Post
 
 # Usage #
 
-`[post_terms taxonomy="category" delimiter=", " links="true" max="0" empty_message=""]
+`[post_terms taxonomy="category" delimiter=", " links="true" max="0" empty_message=""]`
 
 # Params #
 
