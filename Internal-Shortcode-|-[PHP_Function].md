@@ -12,7 +12,7 @@ Adds a custom php function within the post list, and displays the data returned 
 
 # Usage #
 
-`[post_function name="" param=""]
+`[post_function name="" param=""]`
 
 # Params #
 
