@@ -33,7 +33,7 @@ _(integer)_ _(optional)_ Sets the max amount of terms to display. "0" disables t
 Default: "0"
 
 #### empty_message ####
-_(string)_ _(optional)_ Displays a message if no terms are used.
+_(string)_ _(optional)_ Displays a message if no terms are used. Default: ""
 
 # Return #
 
