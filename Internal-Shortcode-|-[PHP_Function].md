@@ -26,7 +26,7 @@ Default: ""
 
 # Return #
 
-(_string_) Meta data values, OR nothing if no meta variable is found.
+(_string_) Returned string from PHP Function.
 
 # Examples/Sample (WIP)#
 
