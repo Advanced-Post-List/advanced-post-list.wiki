@@ -16,7 +16,7 @@ Adds the post/page date & time as GMT timezone.
 # Params #
 
 #### format ####
-(string) (optional) Format used via PHP.
+(string) (optional) Format used via PHP. Default: "m-d-Y"
 
 # Return #
 
