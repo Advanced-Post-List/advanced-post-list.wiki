@@ -7,7 +7,7 @@
 
 # Description #
 
-Adds the Post ID.
+Adds the unique Post ID.
 
 # Usage #
 
