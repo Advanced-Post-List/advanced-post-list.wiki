@@ -7,7 +7,7 @@
 
 # Description #
 
-Post Permalink (URL) Shortcode associated with WP's Permalink configuration for WP_Post Objects.
+Post Permalink (URL) Shortcode associated with WP's Permalink configuration (Settings->Permalinks) for WP_Post Objects.
 
 # Usage #
 
