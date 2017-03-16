@@ -7,7 +7,7 @@
 
 # Description #
 
-Adds the post/page Guid. WP's Default URL (.com/?p=396). 
+Adds the post/page unique url (aka Guid). WP's Default URL (.com/?p=396). 
 
 It is usually preferred to use [\[post_permalink\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Permalink%5D "Internal Shortcode | [Post_Permalink]") structure.
 
