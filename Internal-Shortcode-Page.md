@@ -1,9 +1,9 @@
 ###### ID/Title
 
-* [[ID]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BID%5D) - Post/Page’s unique ID number.
-* [[post_name]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Name%5D) - Post/Page slug name.
-* [[post_slug]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-Post_Slug) - Post/Page slug name.
-* [[post_title]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Title%5D) - Post/Page title.
+* [/[ID/]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BID%5D) - Post/Page’s unique ID number.
+* [\[post_name\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Name%5D) - Post/Page slug name.
+* ["[post_slug]"](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-Post_Slug) - Post/Page slug name.
+* ['[post_title]'](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Title%5D) - Post/Page title.
 
 ###### URL
 
