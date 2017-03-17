@@ -1,5 +1,3 @@
-(__TOC__)
-
 > - [Description](#description)
 > - [Usage](#usage)
 > - [Return](#return)
