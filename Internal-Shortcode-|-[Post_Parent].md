@@ -12,11 +12,11 @@ Adds the 'Page' parent (WP_Query uses Post as a common Post/Page object).
 
 # Usage #
 
-`[post_parent links="true"]`
+`[post_parent link="true"]`
 
 # Params #
 
-#### links ####
+#### link ####
 _(string)_ _(optional)_  Determines whether or not to add a link to the (Parent) Page Title.
 Default: "true"
 
