@@ -17,7 +17,7 @@ Displays the Author Name associated with the post/page.
 # Params #
 
 #### Label ####
-(string) (Optional) Determines which label is used to display Author/User data.
+(string) (Optional) Determines which label is used to display Author/User data. WP Codex get_userdata()](https://codex.wordpress.org/Function_Reference/get_userdata#Notes)
 
  - ID
  - user_name (user_login)
