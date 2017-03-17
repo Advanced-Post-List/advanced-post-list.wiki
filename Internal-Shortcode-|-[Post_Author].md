@@ -110,6 +110,24 @@ File: [advanced-post-list/includes/class/apl_shortcodes.php](https://github.com/
             'user_firstname'    => 'user_firstname',
             'user_lastname'     => 'user_lastname'
         );
-
+        //STEP 2
+        $userData = get_userdata($this->_post->post_author);
+        
+        //STEP 3
+        if (isset($label_type[$atts_value['label']]) && 
+            $userData->has_prop($label_type[$atts_value['label']]))
+        {
+            $return_str .= $userData->get($label_type[$atts_value['label']]);
+        }
+        
+        //STEP 4
+        else
+        {
+            $return_str .= $userData->data->display_name;
+        }
+        
+        //STEP 5
+        return $return_str;
+    }
 # Additional Resources #
 
