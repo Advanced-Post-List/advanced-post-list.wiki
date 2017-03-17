@@ -1,37 +1,24 @@
 These are all the list shortcodes used in List Content which enables you to add post/page data, or related data.
 
 #### ID/Title
-
 * [ID] - Post/Page’s unique ID number.
-
 * [post_name] - Post/Page slug name.
-
 * [post_slug] - Post/Page slug name.
-
 * [post_title] - Post/Page title.
 
 #### URL
-
 * [post_permalink] - Post/Page permalink/url as configured. #1
-
 * [guid] - Post/Page unique url.
 
 #### Time/Date
 
 * [post_date] - Post/Page publish date.
-
     * format="m-d-Y” - Display date as formatted. #2
-
 * [post_date_gmt] - Post/Page publish date  in GMT
-
     * format="m-d-Y” - Display date as formatted. #2
-
 * [post_modified] - Post/Page last modified date.
-
     * format="m-d-Y” - Display date as formatted. #2
-
 * [post_modified_gmt] - Post/Page last modified date in GMT.
-
     * format="m-d-Y” - Display date as formatted. #2
 
 #### Author/User
@@ -143,3 +130,6 @@ These are all the list shortcodes used in List Content which enables you to add 
 6 Taxonomy slugs like **categories**, **post_tag**, **link_category**, **post_format**, and Custom Taxonomies.
 
 7 Refer to [this blog post (kalinbooks site)](http://kalinbooks.com/2011/custom-php-functions/) for instructions with custom PHP shortcodes.
+
+ 
+
