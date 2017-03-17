@@ -12,7 +12,7 @@ Adds the Post Type label a given post belongs to.
 
 # Usage #
 
-`[post_type label="name"]
+`[post_type label="name"]`
 
 # Params #
 
