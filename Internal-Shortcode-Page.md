@@ -1,50 +1,145 @@
-# Internal Shortcodes #
+These are all the list shortcodes used in List Content which enables you to add post/page data, or related data.
 
+#### ID/Title
 
--   **[\[ID\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BID%5D)** - The Unique ID number of the Page/Post.
--   **\[post\_title\]** - Page/Post Title.
--   **[\[post_name\]](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Name%5D)** - Page/Post Slug Name.
--   **\[post\_permalink\]** - The Post/Page permalink.
--   **\[guid\]** - original URL of the Page/Post (post\_permalink is probably better)
--   **\[post\_parent link="true"\]** - Page Parent URL link.
-	-   **Link**: *Default* True/False.
--   **\[post\_author label="display\_name"\]** - Post/Page Author data.
-    -   **Label**: ID, user\_login, user\_pass, user\_nicename, user\_email, user\_url, display\_name, user\_firstname, user\_lastname, nickname, description, primary\_blog.
--   **\[post\_date format="m-d-Y"\]** - Date/Time Page/Post was Created.
-    -   **Format**: Check Note 1\*.
--   **\[post\_date\_gmt format="m-d-Y"\]** - Date/Time Page/Post was Created in GMT Time *.
-    -   **Format**: Check Note 1\*.
--   **\[post\_modified format="m-d-Y"\]** - Date Page/Post was last Modified. 1*
-	- **Format** Check Note 1\*.
--   **\[post\_modified\_gmt format="m-d-Y"\]** - Date/Time Page/Post was last Modified in GMT Time. 1*
-	- **Format** Check Note 1\*.
--   **\[post\_thumb size="full" extract="none"\]** - URL to the page/post's featured image (requires theme support). Possible size paramaters: "thumbnail", "medium", "large" or "full". Possible xtract prameters: "on" or "force". Setting extract to "on" will cause the shortcode to attempt to pull the first image from within the post if it cannot find a featured image. Using "force" will cause it to ignore the featured image altogether. Extracted images always return at the same size they appear in the post.
-	-   **Size**:
-	-   **Extract**:
--   **\[post\_content\]** - Page/Post Content.
--   **\[post\_excerpt length="250"\]** - Page/Post Excerpt.
-	-   **Length** - Any positive integer: *Default* "250".
--   **\[post\_tags delimeter=", " links="true"\]** - List Post/Page Tags.
-	-   **Delimeter** (Delimiter) - String Sequence used in between to specify separate tags: *Default* ", ".
-	-   **Link** - Include the link of the tag(s): *Default* True/False.
--   **\[post\_categories delimeter=", " links="true"\]** - post categories list. Parameters work like tag shortcode.
-	-   **Delimeter** (Delimiter) - String Sequence used in between to specify separate categories.
-	-   **Link** - Include the link of the tag(s): *Default* True/False.
--   **\[post\_meta name="custom\_field\_name"\]** - Page/Post custom field value.
-	-   **Name** - Name of the custom field used in a Post/Page.
--   **\[comment\_count\]** - number of comments posted for this post/page
--   **\[post\_comments before="" after=""\]** - Post/Page comments. Parameters represent text/HTML that will be inserted before and after comment list but will not be displayed if there are no comments. PHP coders: [*learn how to customize comment display (kalinbooks site).*](http://kalinbooks.com/2011/customize-comments-pdf-creation-station)
-	-   **Before** - 
-	-   **After** -
--   **\[item\_number offset="1" increment="1"\]** - the list index for each page/post. Offset parameter sets start position. Increment sets the number you want to increase on each loop.
-	-	**Offset** -
-	-	**Increment** - 
--   **\[final\_end\]** - on the final list item, everything after this shortcode will be excluded. This will allow you to have commas (or anything else) after each item except the last one.
--   **\[post\_pdf\]** - URL to the page/post's PDF file. (Requires Kalin's PDF Creation Station plugin. See help menu for more info.)
--   **\[php\_function name="function\_name" param=""\]** - call a user-defined custom function. Refer to [*this blog post (kalinbooks site)*](http://kalinbooks.com/2011/custom-php-functions/) for instructions.
-	-	**Name** - 
-	-	**Param** - 
+* [ID] - Post/Page’s unique ID number.
 
-1* Time shortcodes have an optional format parameter. Format your dates using these possible tokens: m=month, M=text month, F=full text month, d=day, D=short text Day Y=4 digit year, y=2 digit year, H=hour, i=minute, s=seconds. More tokens listed here: [*http://php.net/manual/en/function.date.php.*](http://php.net/manual/en/function.date.php)
+* [post_name] - Post/Page slug name.
 
-Note: these shortcodes only work in the List item content box on this page.
+* [post_slug] - Post/Page slug name.
+
+* [post_title] - Post/Page title.
+
+#### URL
+
+* [post_permalink] - Post/Page permalink/url as configured. #1
+
+* [guid] - Post/Page unique url.
+
+#### Time/Date
+
+* [post_date] - Post/Page publish date.
+
+    * format="m-d-Y” - Display date as formatted. #2
+
+* [post_date_gmt] - Post/Page publish date  in GMT
+
+    * format="m-d-Y” - Display date as formatted. #2
+
+* [post_modified] - Post/Page last modified date.
+
+    * format="m-d-Y” - Display date as formatted. #2
+
+* [post_modified_gmt] - Post/Page last modified date in GMT.
+
+    * format="m-d-Y” - Display date as formatted. #2
+
+#### Author/User
+
+* [post_author] - Author of Post/Page
+
+    * label="display_name”- Author label value that is displayed (Pre-formatted) #3
+
+#### Image
+
+* [post_thumb] - Post/Page’s Featured Image url.
+
+    * size="thumbnail” - Dimension of image file url. #4
+
+    * extract="none” - HTML img in post_content.
+
+#### Content
+
+* [post_content] - Post/Page content.
+
+* [post_excerpt] - Post/Page excerpt.
+
+    * length="250” - Length of Excerpt.
+
+#### Comments
+
+* [comment_count] - Post/Page amount of comments.
+
+* [post_comments] - Post/Page comments. (Pre-formatted HTML)
+
+    * before="” - Before Post/Page comments.
+
+    * after="” - After Post/Page comments.
+
+#### Parent
+
+* [post_parent] - Page parent title (w/ link).
+
+    * link="true” - Add as HTML link.
+
+#### Post Types & Taxonomies
+
+* [post_type] - Post/Page post type.
+
+    * label="name” - Post type label that is displayed.  #5
+
+* [post_categories] - Post/Page categories.
+
+    * delimiter=", " - Separator to divide categories.
+
+    * links="true” - Add as HTML link.
+
+* [post_tags] - Post/Page tags.
+
+    * delimiter=", " - Separator to divide tags.
+
+    * links="true” - Add as HTML link.
+
+* [post_terms taxonomy="category”] - Post/Page taxonomy terms.
+
+    * taxonomy="category” - (*Required*) Display terms from taxonomy (slug). #6
+
+    * delimiter=", " - Separator to divide terms.
+
+    * links="true” - Add as HTML link.
+
+    * max="0” - Total amount of terms to display.
+
+    * empty_message="” - Display message if no terms are used.
+
+#### Custom Fields/Meta
+
+* [post_meta name="”] - Meta value of Post/Page.
+
+    * name="” - (*Required*) Display value from meta name.
+
+#### Custom Shortcode
+
+* [php_function name="”] - Custom shortcode as a PHP function. #7
+
+    * name="” - (*Required*) Function name.
+
+    * param="” - Param(s) to pass to function.
+
+#### APL Loop Functions
+
+* [item_number] - Index/Number to display in each item in a list.
+
+    * offset="1” - Numeric value to start from.
+
+    * increment="1” - Amount to add by.
+
+* [final_end] - On last item in list, everything after this shortcode will be excluded.
+
+#### Extensions
+
+* [post_pdf] - URL to the Post/Page’s PDF file. (Requires Kalin's PDF Creation Station)
+
+1 Configuration for the permalink structure can be located from the WP Dashboard in [Settings->Permalinks](https://codex.wordpress.org/Settings_Permalinks_Screen).
+
+2 String formatting can be found at [PHP Date - Format](http://php.net/manual/en/function.date.php#refsect1-function.date-parameters).
+
+3 Author/User labels stored within user data objects. Ex. ID, **user_name**, **display_name**, and [more](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Author%5D#label).
+
+4 WP’s default image size/dimension is "**thumbnail**", “**medium**”, “**large**”, and “**full**”. When using custom size “**xx, yy**”, if (custom) size is not found, the closest image dimension will be used. [More info.](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Thumb%5D#size)
+
+5 Post type labels used to display as "name" (plural), “singular_name”, and [more](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-%7C-%5BPost_Type%5D#label).
+
+6 Taxonomy slugs like **categories**, **post_tag**, **link_category**, **post_format**, and Custom Taxonomies.
+
+7 Refer to [this blog post (kalinbooks site)](http://kalinbooks.com/2011/custom-php-functions/) for instructions with custom PHP shortcodes.
