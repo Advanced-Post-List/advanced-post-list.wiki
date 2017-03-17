@@ -85,7 +85,6 @@ These are all the list shortcodes used in List Content which enables you to add 
 * [item_number] - Index/Number to display in each item in a list.
     * offset="1” - Numeric value to start from.
     * increment="1” - Amount to add by.
-
 * [final_end] - On last item in list, everything after this shortcode will be excluded.
 
 #### Extensions
