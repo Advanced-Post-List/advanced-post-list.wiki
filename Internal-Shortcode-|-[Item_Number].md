@@ -8,7 +8,7 @@
 
 # Description #
 
-Adds a custom php function within the post list, and displays the data returned as a string. 
+Adds an index, numeric value, to each item in a (APL) post list. 
 
 # Usage #
 
