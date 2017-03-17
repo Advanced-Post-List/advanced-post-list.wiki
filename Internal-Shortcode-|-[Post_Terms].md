@@ -20,7 +20,7 @@ Adds (custom) taxonomy terms within the associated post/page. Displays both Post
 _(string)_ _(required/optional)_ Determines which taxonomy to display terms from. Only one taxonomy can be used.
 Default: "category"
 
-#### dilimiter ####
+#### delimiter ####
 _(string)_ _(optional)_ Adds a string to divide multiple terms.
 Default: ", "
 
