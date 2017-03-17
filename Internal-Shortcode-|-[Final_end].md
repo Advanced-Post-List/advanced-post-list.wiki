@@ -7,7 +7,7 @@
 
 # Description #
 
-Removes the substring (content) after [final_end] tag when displaying the final post/page in the Post List. 
+Removes the substring (content) after [final_end] tag when displaying the last item (Post/Page) in the post list. For example, excluding the last comma as a separator. 
 
 # Usage #
 
