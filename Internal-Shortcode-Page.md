@@ -7,12 +7,12 @@ These are all the list shortcodes used in List Content which enables you to add 
 * [post_slug] - Post/Page slug name.
 * [post_title] - Post/Page title.
 
-#### URL
+##### URL
 
 * [post_permalink] - Post/Page permalink/url as configured. #1
 * [guid] - Post/Page unique url.
 
-#### Time/Date
+##### Time/Date
 
 * [post_date] - Post/Page publish date.
     * format="m-d-Y” - Display date as formatted. #2
@@ -23,12 +23,12 @@ These are all the list shortcodes used in List Content which enables you to add 
 * [post_modified_gmt] - Post/Page last modified date in GMT.
     * format="m-d-Y” - Display date as formatted. #2
 
-#### Author/User
+###### Author/User
 
 * [post_author] - Author of Post/Page
     * label="display_name”- Author label value that is displayed (Pre-formatted) #3
 
-#### Image
+###### Image
 
 * [post_thumb] - Post/Page’s Featured Image url.
     * size="thumbnail” - Dimension of image file url. #4
