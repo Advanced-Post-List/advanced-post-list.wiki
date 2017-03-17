@@ -85,7 +85,7 @@ Design
 
 -   **List Content** – Design & Style how individual posts will display in the Post List. There’s a multitude of supported formats within this section like HTML, CSS, PHP (*requires the *PHP function* shortcode*), as well as the **Plugin’s Internal Shortcodes**.
 
-    -   ***Internal Shortcodes*** - Used for inserting Post/Page data for each individual Post being displayed in the Post List. Some shortcodes allow params for returning/inserting various data formats. *List of Shortcodes*…
+    -   ***Internal Shortcodes*** - Used for inserting Post/Page data for each individual Post being displayed in the Post List. Some shortcodes allow params for returning/inserting various data formats. [List of Shortcodes](https://github.com/EkoJr/wp-advanced-post-list/wiki/Internal-Shortcode-Page)
         
         **Note**: If you are using these shortcodes outside of the List Content, then errors will be produced as a result.
 
