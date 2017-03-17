@@ -17,7 +17,7 @@ Adds (custom) taxonomy terms within the associated post/page. Displays both Post
 # Params #
 
 #### taxonomy ####
-_(string)_ _(required/optional)_ Determines which taxonomy to display terms from. Only one taxonomy can be used.
+_(string)_ _(required/optional)_ Determines which taxonomy to display terms from. Only one taxonomy can be used. [WP Taxonomy Defaults](https://codex.wordpress.org/Taxonomies#Default_Taxonomies)
 Default: "category"
 
 #### delimiter ####
