@@ -101,4 +101,4 @@
 
 6 Taxonomy slugs like **categories**, **post_tag**, **link_category**, **post_format**, and Custom Taxonomies.
 
-7 Refer to [this blog post (kalinbooks site)](http://kalinbooks.com/2011/custom-php-functions/) for instructions with custom PHP shortcodes.
+7 Refer to [this tutorial](https://github.com/Advanced-Post-List/advanced-post-list/wiki/Tutorial---PHP_Function-Shortcode) for instructions with custom PHP shortcodes.
