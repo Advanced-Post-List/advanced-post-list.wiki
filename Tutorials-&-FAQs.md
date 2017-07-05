@@ -8,3 +8,5 @@ TODO Shortcode not working in Text Widget - http://www.wpbeginner.com/wp-tutoria
 ## Novice ##
 
 ## Advanced ##
+
+[Tutorial - PHP_Function Shortcode](https://github.com/Advanced-Post-List/advanced-post-list/wiki/Tutorial---PHP_Function-Shortcode)
