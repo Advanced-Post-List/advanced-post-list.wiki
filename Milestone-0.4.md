@@ -2,46 +2,46 @@
 
 Here are some of the current ideas in store for 0.4, and given that this version is a subversion update (0.X^.0), it is likely to include a database update **(DB^)**, and/or may have some major altercations. With that in mind, always back-up data and report issues immediately, and if interested in testing development there is the option to download the [Dev Branch](https://github.com/EkoJr/wp-advanced-post-list/tree/dev).
 
-- Core/General 
-    - Improved Error handling. 
-- (Internal) Shortcodes 
-    - Redesign into a Class/Object with shortcode functions.  
-        - Handles replacing List_Content. 
-        - Isolate (internal) shortcodes to Call instance.
-    - Improve shortcode params RegEx to handle attributes in any order, OR use wp shortcode api for better variable handling and regex replacing (stripping shortcode). 
-    - 1* Preset [post_list] (General Global Setting?).
+- [ ] Core/General 
+    - [ ] Improved Error handling. 
+- [ ] (Internal) Shortcodes 
+    - [ ] Redesign into a Class/Object with shortcode functions.  
+        - [ ] Handles replacing List_Content. 
+        - [ ] Isolate (internal) shortcodes to Call instance.
+    - [ ] Improve shortcode params RegEx to handle attributes in any order, OR use wp shortcode api for better variable handling and regex replacing (stripping shortcode). 
+    - [ ] 1* Preset [post_list] (General Global Setting?).
       Note: Default display nothing. 
-- Filter 
-    - Create Class APL_Filter. **DB^** 
-    - Time & Date preset settings?. **DB^** 
-- Design 
-    - Create Class APL_Design. [#9](https://github.com/EkoJr/wp-advanced-post-list/issues/9) **DB^** 
-- Change APLPresetObj and/or APLPresetDbObj to save ID names for Filter and Design. **DB^** 
-    - [Prep]Move Filter & Design settings to separate Objects/Classes. 
-- Extension Support 
-    - Allows custom functionality for others. 
-    - Custom Filter Hook 
-    - Inject 3rd party plugins (bbPress)& API (Social media) 
-    - Multi Layout support for Admin UI 
-- **[Prep]** Internalization & Localization (Translation Support). [#6](https://github.com/EkoJr/wp-advanced-post-list/issues/6) 
+- [ ] Filter 
+    - [ ] Create Class APL_Filter. **DB^** 
+    - [ ] Time & Date preset settings?. **DB^** 
+- [ ] Design 
+    - [ ] Create Class APL_Design. [#9](https://github.com/EkoJr/wp-advanced-post-list/issues/9) **DB^** 
+- [ ] Change APLPresetObj and/or APLPresetDbObj to save ID names for Filter and Design. **DB^** 
+    - [ ] [Prep]Move Filter & Design settings to separate Objects/Classes. 
+- [ ] Extension Support 
+    - [ ] Allows custom functionality for others. 
+    - [ ] Custom Filter Hook 
+    - [ ] Inject 3rd party plugins (bbPress)& API (Social media) 
+    - [ ] Multi Layout support for Admin UI 
+- [ ] **[Prep]** Internalization & Localization (Translation Support). [#6](https://github.com/EkoJr/wp-advanced-post-list/issues/6) 
 
 
 Front-end UI 
 
-- General Design/Style UI 
-    - Follow WP's Default Style.
-    - Redesign Before, Content, & After to hide Before & After. 
-        - Hide/Enable Exit Message.
-    - Hide & show post_types on demand.
-- Admin Dashboard Side Menu UI. [#10](https://github.com/EkoJr/wp-advanced-post-list/issues/10) 
-    - Create WP Dashboard Side Menu.
-        - Dashboard
-        - Database (All Presets)
+- [ ] General Design/Style UI 
+    - [ ] Follow WP's Default Style.
+    - [ ] Redesign Before, Content, & After to hide Before & After. 
+        - [ ] Hide/Enable Exit Message.
+    - [ ] Hide & show post_types on demand.
+- [ ] Admin Dashboard Side Menu UI. [#10](https://github.com/EkoJr/wp-advanced-post-list/issues/10) 
+    - [ ] Create WP Dashboard Side Menu.
+        - [ ] Dashboard
+        - [ ] Database (All Presets)
             - All/Presets
-        - Add New
-            - Preset
-                - Preview
-        - General Setting
+        - [ ] Add New
+            - [ ] Preset
+                - [ ] Preview
+        - [ ] General Setting
 
 ## (Internal Shortcodes) ##
 
