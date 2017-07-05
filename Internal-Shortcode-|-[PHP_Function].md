@@ -10,6 +10,8 @@
 
 Adds a custom php function within the post list, and displays the data returned as a string. 
 
+For instructions on how to use this, follow the [php_function shortcode tutorial](https://github.com/Advanced-Post-List/advanced-post-list/wiki/Tutorial---PHP_Function-Shortcode)
+
 # Usage #
 
 `[post_function name="" param=""]`
@@ -113,3 +115,4 @@ File: [advanced-post-list/includes/class/apl_shortcodes.php](https://github.com/
 
 # Additional Resources #
 
+[Tutorial PHP_Function Shortcode](https://github.com/Advanced-Post-List/advanced-post-list/wiki/Tutorial---PHP_Function-Shortcode)
