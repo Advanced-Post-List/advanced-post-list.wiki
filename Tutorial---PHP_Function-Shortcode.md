@@ -1,7 +1,9 @@
 ## Summary
 
-The [php_function] shortcode is a method to create custom shortcodes to be used within the List Content. It enables the the ability to create custom shortcodes for custom formatting, additional data, & other functions. By default, the [WP_Post](https://codex.wordpress.org/Class_Reference/WP_Post) always passed in the first param.
-**Important Note**: Two params are required with the custom php function.
+The [php_function] shortcode is a method to create custom shortcodes to be used within the List Content. It enables the the ability to create custom shortcodes for custom formatting, additional data, & other functions.
+
+**Important Note**: One param is required with the custom php function. By default, the [WP_Post](https://codex.wordpress.org/Class_Reference/WP_Post) always passed in the first param.
+
 
 ## Requirements
 
