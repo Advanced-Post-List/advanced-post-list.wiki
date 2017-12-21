@@ -1,7 +1,5 @@
 Welcome to the Wiki section for APL. This Wiki is where most of the details and tutorials will be, and is also open for others to contribute in some way to the knowledge base.
 
-#### **[Home](https://github.com/Advanced-Post-List/advanced-post-list/wiki)** ####
-
 1. [Getting Started](https://github.com/Advanced-Post-List/advanced-post-list/wiki/Getting-Started)
 	1. [Download/Install](https://github.com/Advanced-Post-List/advanced-post-list/wiki/Download-Install)
 	2. [Locate Plugin Settings](https://github.com/Advanced-Post-List/advanced-post-list/wiki/Locate-Plugin-Settings)
